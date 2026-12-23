@@ -1,0 +1,9 @@
+Ecological analysis environment
+Python 3.12.8
+pandas 2.2.3
+NumPy 2.2.1
+
+HDG motif screening
+Python 3.x
+Biopython (version not recorded in the supplied analysis archive)
+MAFFT (required for LadA reference-position alignment; version not recorded)
